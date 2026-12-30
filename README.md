@@ -10,28 +10,29 @@ Personal repository to track my progress in the **8-Week DSA using Python** plan
 
 ## Current Status
 
-**Week 1 completed** (22 Dec – 28 Dec 2026)
+**Week 1 completed** · **Week 2 in progress** (up to Day 9 – 30 Dec 2026)
 
-| Week | Topic                        | Status     |
-|------|------------------------------|------------|
-| 1    | Python Basics + Arrays       | ✅ Completed |
-| 2    | Strings + Array Patterns     | ⏳ Upcoming |
-| 3    | Linked Lists                 | ⏳ Upcoming |
-| 4    | Stacks, Queues & Recursion   | ⏳ Upcoming |
-| 5    | Searching & Sorting          | ⏳ Upcoming |
-| 6    | Trees                        | ⏳ Upcoming |
-| 7    | Graphs                       | ⏳ Upcoming |
-| 8    | Dynamic Programming          | ⏳ Upcoming |
+| Week | Topic                        | Status          |
+|------|------------------------------|-----------------|
+| 1    | Python Basics + Arrays       | ✅ Completed     |
+| 2    | Strings + Array Patterns     | 🔄 In Progress  |
+| 3    | Linked Lists                 | ⏳ Upcoming     |
+| 4    | Stacks, Queues & Recursion   | ⏳ Upcoming     |
+| 5    | Searching & Sorting          | ⏳ Upcoming     |
+| 6    | Trees                        | ⏳ Upcoming     |
+| 7    | Graphs                       | ⏳ Upcoming     |
+| 8    | Dynamic Programming          | ⏳ Upcoming     |
 
 See detailed day-wise progress → [progress.md](./progress.md)
 
 ---
 
-## Folder Structure (Week 1)
+## Folder Structure
 
 ```
-01-python-basics/     → Day 1 & Day 2 concepts
-02-arrays/            → Day 3 to Day 6 concepts + practice
+01-python-basics/     → Day 1 & Day 2
+02-arrays/            → Day 3 to Day 6
+03-strings/           → Day 8 & Day 9 (ongoing)
 progress.md           → Daily checklist
 ```
 
