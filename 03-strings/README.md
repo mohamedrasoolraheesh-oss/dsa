@@ -26,4 +26,4 @@ Strings are sequences of characters. Many interview questions use strings.
 
 Use the AI Prompt in every file.
 
-> Studied from professor's repository during Days 8–9 (29–30 Dec).
+> Full string module studied from professor's repository (Days 8–11).
