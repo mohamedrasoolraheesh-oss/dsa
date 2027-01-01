@@ -10,7 +10,7 @@ Personal repository to track my progress in the **8-Week DSA using Python** plan
 
 ## Current Status
 
-**Week 1 completed** · **Week 2 in progress** (up to Day 9 – 30 Dec 2026)
+**Week 1 completed** · **Week 2 in progress** (up to Day 11 – 1 Jan 2027)
 
 | Week | Topic                        | Status          |
 |------|------------------------------|-----------------|
@@ -32,7 +32,7 @@ See detailed day-wise progress → [progress.md](./progress.md)
 ```
 01-python-basics/     → Day 1 & Day 2
 02-arrays/            → Day 3 to Day 6
-03-strings/           → Day 8 & Day 9 (ongoing)
+03-strings/           → Day 8 to Day 11 (complete string module)
 progress.md           → Daily checklist
 ```
 
